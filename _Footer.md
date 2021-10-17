@@ -1,0 +1,1 @@
+https://www.automatizari-scada.ro/conectivitate-iot/ce-este-mqtt/
