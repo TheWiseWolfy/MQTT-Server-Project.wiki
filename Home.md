@@ -1,6 +1,6 @@
 Welcome to the MQTT-Server-Project wiki!
 
-
+Acesta este un server de MQTT implementat dupa versiunea 3.1.1
 
 Modelul de functionare cu MQTT
 
@@ -11,7 +11,7 @@ Modelul descris de standardul MQTT functioneaza dupa urmatoarea secventa de acti
 
 ## Intrebari:
 
-Putem implementa proiectul in ce versiune de MQTT dorim noi ?
+Ce recomandari aveti pentru arhitectura aplicatiei ?
 
 Ne puteti ajuta sa gasim un client generic, recomandari ?
 
